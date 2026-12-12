@@ -19,7 +19,7 @@ importers:
         version: 15.1.0
       glob:
         specifier: ^15.0.0
-        version: 15.0.2
+        version: 15.0.3
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.4.15
@@ -869,8 +869,8 @@ packages:
     peerDependencies:
       tslib: '2'
 
-  glob@15.0.2:
-    resolution: {integrity: sha512-/1BMdVXr0J+N1dQKcx8Nj7gHaJxXNAGwlqzrXigELQiILxcVpA40s7UhFB42DBafzHnqOZTPJ955/Gf308xKjA==}
+  glob@15.0.3:
+    resolution: {integrity: sha512-jS0UFLp3y/7+mmgtCmiEx/MVMXZFkDZrXXBOKwRD12dDrFCH6LAu0m1Px+irJN2ZMkS6GDpl+SWNNbujFicajg==}
     engines: {node: 20 || >=22}
 
   hyperdyperid@1.2.0:
@@ -977,8 +977,8 @@ packages:
   memium@0.3.11:
     resolution: {integrity: sha512-CwmIpLVSG7UToDj2sYAZFDkpco30OPsXpaCnt+7Z7JQaulCjH5UvwJIctTIHmgQdFqk8pliBsPLnH5OZcDLZyQ==}
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.12:
+    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
     engines: {node: 20 || >=22}
 
   nanoid@3.3.20:
@@ -1935,9 +1935,9 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  glob@15.0.2:
+  glob@15.0.3:
     dependencies:
-      minimatch: 11.0.10
+      minimatch: 11.0.12
       path-scurry: 4.1.0
 
   hyperdyperid@1.2.0: {}
@@ -2031,7 +2031,7 @@ snapshots:
       kerium: 1.4.2
       utilium: 2.8.8
 
-  minimatch@11.0.10:
+  minimatch@11.0.12:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.0.12
