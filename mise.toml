@@ -1,2 +1,2 @@
 [tools]
-pnpm = "12"
+"aqua:pnpm/pnpm" = "12"
