@@ -19,7 +19,7 @@ importers:
         version: 15.1.0
       glob:
         specifier: ^15.0.0
-        version: 15.0.8
+        version: 15.0.9
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.4.15
@@ -880,8 +880,8 @@ packages:
     peerDependencies:
       tslib: '2'
 
-  glob@15.0.8:
-    resolution: {integrity: sha512-7VD35dP9lPgD6E8QIlQcFxUv28cu04HE7EsLOzb4fvbJmdy3NazgLGMd+SGrZWjob0ZPYubRz95Am9M7bH/RDQ==}
+  glob@15.0.9:
+    resolution: {integrity: sha512-EhPyXcDQZ2vj4bNPJp4+W69z70+i0WgA5CwgQhvGfJ7liP7r2hFHBC3n9W6eS/dxWqOgvWLHDw26W/PO7LVsAA==}
     engines: {node: 20 || >=22}
 
   hyperdyperid@1.2.0:
@@ -1010,8 +1010,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  path-scurry@4.1.2:
-    resolution: {integrity: sha512-oq4e9nNEdqaaFQVKfx2agcXj8kQbUq0R3dHXYuI5vOUfDKgCamsNKqvpeEaCTJa2MkYSvsfH9s2RH0CSIzoBug==}
+  path-scurry@4.1.4:
+    resolution: {integrity: sha512-BbWFe6YCp4XxBVXBsoZwkQWr+hvVJnfVQNIQ8uE1OqLklAdM2WMRtY4qrMQZHyLT7bQPrkoA4HZB7grXy9vCRw==}
     engines: {node: 20 || >=22}
 
   picocolors@1.1.1:
@@ -1960,10 +1960,10 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  glob@15.0.8:
+  glob@15.0.9:
     dependencies:
       minimatch: 11.0.19
-      path-scurry: 4.1.2
+      path-scurry: 4.1.4
 
   hyperdyperid@1.2.0: {}
 
@@ -2070,7 +2070,7 @@ snapshots:
 
   obug@3.0.0: {}
 
-  path-scurry@4.1.2: {}
+  path-scurry@4.1.4: {}
 
   picocolors@1.1.1: {}
 
