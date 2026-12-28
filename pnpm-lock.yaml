@@ -19,7 +19,7 @@ importers:
         version: 15.1.0
       glob:
         specifier: ^15.0.0
-        version: 15.0.10
+        version: 15.0.12
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.4.15
@@ -880,8 +880,8 @@ packages:
     peerDependencies:
       tslib: '2'
 
-  glob@15.0.10:
-    resolution: {integrity: sha512-hl78sqljbrc9wePN2ymY7j+5MHz9cke4ts6N8mz319Iviiky46bDXhtP1mInQgxegnnF87aINzYCv+JKpPxA2Q==}
+  glob@15.0.12:
+    resolution: {integrity: sha512-Ahx4V6mD0SUirAdkdd/PyxUIsoO0GOJH2gdqqkd6/X/6dGVay2G64j9V3hcFMRFEhCPLdXE3UXjV6dmDaWfi6w==}
     engines: {node: 20 || >=22}
 
   hyperdyperid@1.2.0:
@@ -1960,7 +1960,7 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  glob@15.0.10:
+  glob@15.0.12:
     dependencies:
       minimatch: 11.0.23
       path-scurry: 4.1.5
